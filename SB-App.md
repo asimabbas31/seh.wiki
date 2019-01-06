@@ -41,10 +41,13 @@ Prepare Ansible Playbook
 Ansible uses a folder structure that looks like this:
 
 ubuntu@ip-172-31-31-214:/etc/ansible# ls
+
 ansible.cfg  asim-ssh.pem  ec2_prov_playbook.retry  ec2_prov_playbook.yml  hosts  inventory  variables.yml
 
 ansible.cfg 
 [ansible.cfg](https://github.com/asimabbas31/seh/blob/master/ansible.cfg)
+[ec2_prov_playbook.yml](https://github.com/asimabbas31/seh/blob/master/ec2_prov_playbook.yml)
+
 
 
 
