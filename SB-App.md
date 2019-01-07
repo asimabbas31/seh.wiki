@@ -46,6 +46,7 @@ ansible.cfg  asim-ssh.pem  ec2_prov_playbook.retry  ec2_prov_playbook.yml  hosts
 
 ansible.cfg 
 [ansible.cfg](https://github.com/asimabbas31/seh/blob/master/ansible.cfg)
+ec2_prov_playbook.yml 
 [ec2_prov_playbook.yml](https://github.com/asimabbas31/seh/blob/master/ec2_prov_playbook.yml)
 
 
